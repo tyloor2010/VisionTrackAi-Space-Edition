@@ -1,9 +1,6 @@
 /*
  * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
- * - Keep every @import in this top block, above @theme and the rest of the file. Install an
- *   npm package before @importing its CSS. Never @import a remote URL (web fonts, CDN CSS): the
- *   build resolves @import from the filesystem. Load those with a <link> in the head() of
- *   src/routes/__root.tsx and name the family in a --font-* token in @theme inline below.
+ * - Keep every @import in this top block, above @theme and the rest of the file.
  */
 @import "tailwindcss" source(none);
 @source "../src";
@@ -30,9 +27,9 @@
  */
 
 @theme inline {
-  --font-display: "Michroma", "Orbitron", sans-serif;
-  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-display: "Arial Narrow", Arial, sans-serif;
+  --font-sans: Arial, ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Courier New", ui-monospace, monospace;
   --color-safe: var(--safe);
   --color-warn: var(--warn);
   --color-critical: var(--critical);

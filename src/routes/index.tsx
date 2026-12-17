@@ -1,8 +1,6 @@
-import { createFileRoute } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, ArrowUpRight, UserRoundPlus } from "lucide-react";
 import { useState } from "react";
 
-import moon from "@/assets/moon-astronaut.jpg.asset.json";
 import { BenchmarksSection } from "@/components/site/benchmarks-section";
 import { ContactDialog } from "@/components/site/contact-dialog";
 import { DemoSection } from "@/components/site/demo-section";
@@ -14,28 +12,6 @@ import { SiteFooter } from "@/components/site/site-footer";
 import { SolutionSection } from "@/components/site/solution-section";
 import { SystemSection } from "@/components/site/system-section";
 import { TeamSection } from "@/components/site/team-section";
-
-export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "VisionTrack: Orbital — Real-Time Space Debris Detection" },
-      {
-        name: "description",
-        content:
-          "VisionTrack: Orbital (SpaceBox-01) is an autonomous offline edge AI vision system for real-time space debris detection and satellite collision avoidance.",
-      },
-      { property: "og:title", content: "VisionTrack: Orbital — Real-Time Space Debris Detection" },
-      {
-        property: "og:description",
-        content:
-          "SpaceBox-01 detects and tracks approaching debris on board the satellite, estimates collision risk and triggers avoidance without waiting for Earth.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
-  component: Index,
-});
 
 const SERVICES = [
   {
@@ -60,7 +36,7 @@ const SERVICES = [
   },
 ];
 
-function Index() {
+export function Index() {
   const [active, setActive] = useState(0);
   const [contactOpen, setContactOpen] = useState(false);
   const service = SERVICES[active] ?? SERVICES[0];
@@ -75,7 +51,7 @@ function Index() {
           className="relative isolate flex min-h-screen w-full flex-col overflow-hidden bg-background text-foreground"
         >
           <img
-            src={moon.url}
+            src={`${import.meta.env.BASE_URL}images/moon-astronaut.svg`}
             alt="Astronaut standing on the Moon looking at Earth at night"
             fetchPriority="high"
             className="absolute inset-0 -z-20 h-full w-full object-cover object-[50%_70%]"

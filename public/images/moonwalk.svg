@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="night" y2="1">
+      <stop stop-color="#080d1a"/><stop offset=".7" stop-color="#14243a"/><stop offset="1" stop-color="#536176"/>
+    </linearGradient>
+    <linearGradient id="moon" y2="1">
+      <stop stop-color="#a1adbb"/><stop offset="1" stop-color="#384457"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#night)"/>
+  <circle cx="1450" cy="275" r="122" fill="#e2e8ef" opacity=".78"/>
+  <path d="M0 700 252 626l197 48 256-120 173 116 242-98 201 78 210-134 389 145v419H0Z" fill="#334157"/>
+  <path d="M0 823q218-95 438-41t455-8q242-73 464 11t563-38v333H0Z" fill="url(#moon)"/>
+  <g fill="#f5f8fc" opacity=".9">
+    <circle cx="182" cy="198" r="2"/><circle cx="421" cy="322" r="3"/><circle cx="716" cy="157" r="2"/>
+    <circle cx="967" cy="288" r="2"/><circle cx="1186" cy="122" r="3"/><circle cx="1690" cy="491" r="2"/>
+    <circle cx="103" cy="470" r="3"/><circle cx="804" cy="488" r="2"/><circle cx="1862" cy="144" r="3"/>
+  </g>
+</svg>
