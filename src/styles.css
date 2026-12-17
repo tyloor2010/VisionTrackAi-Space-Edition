@@ -27,9 +27,9 @@
  */
 
 @theme inline {
-  --font-display: "Arial Narrow", Arial, sans-serif;
-  --font-sans: Arial, ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "Courier New", ui-monospace, monospace;
+  --font-display: "Michroma", "Orbitron", sans-serif;
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
   --color-safe: var(--safe);
   --color-warn: var(--warn);
   --color-critical: var(--critical);

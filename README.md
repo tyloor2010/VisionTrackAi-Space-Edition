@@ -35,6 +35,8 @@ Camera frames
 
 The ground prototype is not a space-qualified system. A space-grade design would require mission-qualified imaging and compute hardware, radiation and thermal qualification, fault-tolerant software, and system-level verification.
 
+The hero JPEG and section videos/posters retain their original public asset URLs on the source project's host. The binary files are not present in the Git history, and could not be downloaded in this environment. A fully self-contained deployment requires exporting those files and placing them under `public/`.
+
 ## Hardware comparison
 
 | Area | Space-grade concept | Ground prototype (SpaceBox-01) |
@@ -79,8 +81,7 @@ The production build is written to `dist/`. Run `npm run preview` to serve that 
 ├── index.html                     # Vite HTML entry
 ├── public/
 │   ├── .nojekyll
-│   ├── favicon.svg
-│   └── images/                    # Locally served SVG backgrounds
+│   └── favicon.svg
 ├── src/
 │   ├── components/site/           # Page sections and contact dialog
 │   ├── components/ui/             # Shared interface components

@@ -13,6 +13,9 @@ import { SolutionSection } from "@/components/site/solution-section";
 import { SystemSection } from "@/components/site/system-section";
 import { TeamSection } from "@/components/site/team-section";
 
+const ORIGINAL_ASSET_ROOT = "https://visiontrackaispaceedition.lovable.app/__l5e/assets-v1";
+const HERO_IMAGE_URL = `${ORIGINAL_ASSET_ROOT}/308dd1c7-4b17-4b3e-baf0-f058d327ffce/moon-astronaut.jpg`;
+
 const SERVICES = [
   {
     title: "Local Processing",
@@ -51,7 +54,7 @@ export function Index() {
           className="relative isolate flex min-h-screen w-full flex-col overflow-hidden bg-background text-foreground"
         >
           <img
-            src={`${import.meta.env.BASE_URL}images/moon-astronaut.svg`}
+            src={HERO_IMAGE_URL}
             alt="Astronaut standing on the Moon looking at Earth at night"
             fetchPriority="high"
             className="absolute inset-0 -z-20 h-full w-full object-cover object-[50%_70%]"
